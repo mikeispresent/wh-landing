@@ -67,7 +67,7 @@
                 <ul>
                     <li><strong>Private Location:</strong> You may choose to input a specific location (verified via Google Places API) to enable "Near Me" discovery features. This data is private and used only for localizing recommendations.</li>
                     <li><strong>Approximate Location for Explore:</strong> If you have already allowed location access, Explore sends your phone's approximate location, rounded to about 100 meters, when it sorts restaurants by distance. We use it only to sort that list and do not save it. If you have not allowed location access, Explore uses the city saved in your account instead.</li>
-                    <li><strong>Adding a New Place:</strong> If you add a new place using &ldquo;I&rsquo;m here,&rdquo; we save your phone&rsquo;s location at that moment as the place&rsquo;s location. We keep a private record of which account added it, to handle abuse, and we don&rsquo;t keep your location history.</li>
+                    <li><strong>Adding a New Place:</strong> If you add a new place using &ldquo;I&rsquo;m here,&rdquo; we save your phone&rsquo;s location at that moment as the place&rsquo;s location. We keep a private record of which account added it, to handle abuse, and we don&rsquo;t keep your location history. The record of who added it is deleted when you delete your account.</li>
                     <li><strong>Public Profile Location:</strong> You may choose to display a location on your public profile (e.g., "Chicago"). This is free-text and fully optional.</li>
                     <li><strong>Visit Detection (Opt-In Only):</strong> If you enable "Smart Restaurant Reminders," the app uses Apple's visit detection technology (CLVisit) to detect when you leave a restaurant-like location. This uses cell tower and Wi-Fi signals, not continuous GPS tracking. Visit detection runs on your device, and visit locations are never sent to our servers. To name the restaurant you visited, your phone asks Apple Maps what is nearby, which sends that location to Apple. Apple handles it under its <a href="https://www.apple.com/legal/privacy/">Privacy Policy</a>. The only data stored locally on your device is: (a) coordinate hashes used to suppress repeat notifications at locations you've blocked, and (b) your opt-in preference. You can disable this feature at any time in your account notification settings, which also clears all stored location data.</li>
                 </ul>
@@ -283,7 +283,7 @@
                     <li><strong>Right to Correct:</strong> You may request that we correct inaccurate personal information we maintain about you.</li>
                     <li><strong>Right to Delete:</strong> You may request the deletion of your personal data (subject to any posts you choose to leave up anonymously and the records described in Section 10).</li>
                     <li><strong>Right to Opt-Out of Sale or Sharing:</strong> WildHeavy does not sell your personal information and does not share it for cross-context behavioral advertising. We have no "sale" or "sharing" to opt out of.</li>
-                    <li><strong>Right to Limit Use of Sensitive Personal Information:</strong> If you choose to save food allergies or dietary restrictions, that information may be considered sensitive personal information under California law. We use it only to provide the features you choose to use: showing it on your profile, helping others with the same restrictions find you, and filtering recommendations. We do not use it to infer characteristics about you. Because we use it only for that purpose, there is no additional use to limit. You can delete it at any time in your profile settings.</li>
+                    <li><strong>Right to Limit Use of Sensitive Personal Information:</strong> If you choose to save food allergies or dietary restrictions, that information may be considered sensitive personal information under California law. We use it only to provide the features you choose to use: showing it on your profile, helping others with the same restrictions find you, and filtering recommendations. We do not use it to infer characteristics about you. Because we use it only for that purpose, there is no additional use to limit. You can delete it at any time in your profile settings. If you use &ldquo;I&rsquo;m here&rdquo; to add a place, we use that precise location only to set the place&rsquo;s location.</li>
                     <li><strong>Non-Discrimination:</strong> We will not discriminate against you for exercising these rights.</li>
                 </ul>
                 <p>To exercise these rights, contact <a href="mailto:support@wildheavy.com">support@wildheavy.com</a>. We will respond within 45 days.</p>
@@ -349,6 +349,7 @@
             <a href="/terms.html">Terms</a>
             <a href="/privacy.html">Privacy</a>
             <a href="/dmca.html">DMCA</a>
+            <a href="/location-data.html">Location Data</a>
             <a href="/account-deletion.html">Delete Account</a>
             <a href="mailto:support@wildheavy.com">Contact</a>
         </div>
